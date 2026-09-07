@@ -26,9 +26,9 @@ import com.bloomreach.cms.redis.Constants
 class SearchHandler(val cacheUpdater: CacheUpdater, val cacheReader: CacheReader, dbName: String) extends LazyLogging {
 
   /**
-    * Methods takes a set of queries
-    * It then find out which documents satisfies those queries
-    * For all those document desired projections are returned
+    * Method takes a set of queries
+    * It then finds out which documents satisfy those queries
+    * For all those documents desired projections are returned
     * For eg for Selection set Set( FieldMatchingQuery("config/key1/key2", "true"))
     * and Projection Set("account-id")
     * The methods returns an array of account id for all documents whose key2 field is true

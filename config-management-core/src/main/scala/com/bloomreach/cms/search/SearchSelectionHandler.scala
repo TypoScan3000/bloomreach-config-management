@@ -37,7 +37,7 @@ case class SearchSelectionHandler(val cacheUpdater: CacheUpdater,
     *
     * @param selectionList ( List of all selection entities )
     * @param universeOfDocuments ( Set of all documents )
-    * @return  (Set of all document name that satisfy all selection query)
+    * @return  (Set of all document names that satisfy all selection queries)
     */
   def findAllDocumentsForSelectionList(selectionList: List[SelectionEntity],
                                       universeOfDocuments : Set[_ <: SearchDocument]) : Set[_ <: SearchDocument]= {

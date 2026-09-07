@@ -33,7 +33,7 @@ case class DocumentSearchPath(val pathString: String, val cacheUpdater: CacheUpd
   val REALM_POS_IN_SEARCH_PATH = 2
 
   /**
-    * if the realm string is "*" we get all realm for the given database
+    * if the realm string is "*" we get all realms for the given database
     *
     * @param realmString
     * @param dbName
@@ -49,7 +49,7 @@ case class DocumentSearchPath(val pathString: String, val cacheUpdater: CacheUpd
   }
 
   /**
-    * if the document string is "*" we get all realm for the given database
+    * if the document string is "*" we get all documents for the given database
     *
     * @param documentString
     * @param dbName

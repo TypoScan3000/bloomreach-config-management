@@ -31,7 +31,7 @@ case class SearchProjectionHandler(val cacheUpdater: CacheUpdater,
 
 
   /**
-    * Return a JObject containg projection from a specific Document
+    * Return a JObject containing projection from a specific Document
     * @param document
     * @param fieldNames
     * @return
@@ -64,7 +64,7 @@ case class SearchProjectionHandler(val cacheUpdater: CacheUpdater,
   }
 
   /**
-    * Takes a set of document and set of fields which we need to extract
+    * Takes a set of documents and set of fields which we need to extract
     * Return a JArray where each element is a JObject containing projection for each document
     * @param documentSet
     * @param fieldNames
@@ -88,8 +88,8 @@ case class SearchProjectionHandler(val cacheUpdater: CacheUpdater,
   }
 
   /**
-    * In some cases user just give the name of field they want to project. Feg :- account-id
-    * This method gets back the original path refered by the string
+    * In some cases user just gives the name of field they want to project. Eg :- account-id
+    * This method gets back the original path referred by the string
     * So "account-id" will be converted to "config/account/account-id"
     * @param projectionField (a string)
     * @return (the full key path in json represented by projectionField
@@ -99,7 +99,7 @@ case class SearchProjectionHandler(val cacheUpdater: CacheUpdater,
   }
 
   /**
-    * For given set of document the method returns a JArray containing projection of the specific fields
+    * For given set of documents the method returns a JArray containing projection of the specific fields
     * @param documentSet
     * @return
     */

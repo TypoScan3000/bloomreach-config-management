@@ -68,7 +68,7 @@ object SearchUtils {
 
     // We only add quote if not already present
     // We also don't add quotes if one quote is present on either side
-    // (as the string can be splitted inside a string)
+    // (as the string can be split inside a string)
     if(s.last.toString == "\"" || s(0).toString == "\"") {
       return s
     } else {
@@ -77,7 +77,7 @@ object SearchUtils {
   }
 
   /**
-    * Following function adds quotes for all string literal in a json
+    * Following function adds quotes for all string literals in a json
     * (Those already having " is left behind
     * For eg {arr:[1,true,kk,"ll"]} is converted to {"arr":[1,true,"kk","ll"]}
     *
@@ -128,7 +128,7 @@ object SearchUtils {
   }
   
   /**
-    * Checks if it is an array search for fieldmatching
+    * Checks if it is an array search for field matching
     * ie return true for feed_id="1" and false for 1
     *
     * @param queryClause
@@ -210,7 +210,7 @@ object SearchUtils {
   }
   
   /**
-   * Retruns all the lazy documents from the universe of documents
+   * Returns all the lazy documents from the universe of documents
    * @param universeOfDocument
    * @return
    */

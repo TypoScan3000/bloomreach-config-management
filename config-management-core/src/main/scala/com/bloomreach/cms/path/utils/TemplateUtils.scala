@@ -123,7 +123,7 @@ object TemplateUtils {
         }
         JObject(x.toList)
       }
-      //if lable was a key at first level, then call the child recursively
+      //if label was a key at first level, then call the child recursively
       case JObject(_) => removeLevelWithName(label, child.asInstanceOf[JObject])
       case _ => child
     }

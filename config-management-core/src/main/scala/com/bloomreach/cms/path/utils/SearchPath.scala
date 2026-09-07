@@ -46,9 +46,9 @@ class SearchPath(val path: String) {
     }
     
     /**
-      * Checks if it is an array index search or search of fieldmatching
+      * Checks if it is an array index search or search of field matching
       * ie return true for feed_id="1" and false for 1
-      * ( for query cluse is feed[feed_id="1"] and feed[1] respectively )
+      * ( for query clause is feed[feed_id="1"] and feed[1] respectively )
       *
       * @return
       */
@@ -105,7 +105,7 @@ class SearchPath(val path: String) {
   def getNearestDirectKey(): String = {
     val listOfSearchClauses = getListOfSearchClauses()
     if(listOfSearchClauses.size > 0) {
-      //there is at least one search cluase in this search path
+      //there is at least one search clause in this search path
       return listOfSearchClauses(0).from
     } else {
       //there is no search clause in this search path
